@@ -1,0 +1,830 @@
+{
+  "dataset_id": "paysim_20261229_174241_745c0f",
+  "focus_account": "C_MULE_HUB_05",
+  "graph_stats": {
+    "total_nodes": 155,
+    "total_edges": 200,
+    "subgraph_nodes": 7,
+    "subgraph_edges": 9
+  },
+  "motifs": {
+    "fan_out": [
+      {
+        "account": "C_MULE_HUB_13",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 4,
+        "tx_count": 4,
+        "total_outflow": 68744.65,
+        "step_span": 1,
+        "fraud_hits": 5
+      },
+      {
+        "account": "C_MULE_HUB_07",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 4,
+        "tx_count": 4,
+        "total_outflow": 66039.66,
+        "step_span": 1,
+        "fraud_hits": 5
+      },
+      {
+        "account": "C_MULE_HUB_05",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 4,
+        "tx_count": 4,
+        "total_outflow": 46323.89,
+        "step_span": 1,
+        "fraud_hits": 5
+      },
+      {
+        "account": "C1092",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 3,
+        "tx_count": 4,
+        "total_outflow": 5785.5,
+        "step_span": 4,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1034",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 4,
+        "tx_count": 4,
+        "total_outflow": 3595.84,
+        "step_span": 11,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1067",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 3,
+        "tx_count": 3,
+        "total_outflow": 2951.47,
+        "step_span": 13,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1100",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 3,
+        "tx_count": 3,
+        "total_outflow": 2862.44,
+        "step_span": 6,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1118",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 5,
+        "tx_count": 5,
+        "total_outflow": 2747.37,
+        "step_span": 16,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1070",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 5,
+        "tx_count": 5,
+        "total_outflow": 2047.82,
+        "step_span": 9,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1114",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 3,
+        "tx_count": 3,
+        "total_outflow": 1896.51,
+        "step_span": 10,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1062",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 3,
+        "tx_count": 3,
+        "total_outflow": 1870.91,
+        "step_span": 3,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1101",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 4,
+        "tx_count": 4,
+        "total_outflow": 1870.84,
+        "step_span": 11,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1014",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 3,
+        "tx_count": 3,
+        "total_outflow": 1853.54,
+        "step_span": 5,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1009",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 4,
+        "tx_count": 4,
+        "total_outflow": 1792.84,
+        "step_span": 8,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1115",
+        "pattern": "fan_out_splitting",
+        "unique_targets": 4,
+        "tx_count": 4,
+        "total_outflow": 1647.83,
+        "step_span": 5,
+        "fraud_hits": 0
+      }
+    ],
+    "fan_in": [
+      {
+        "account": "C_EXIT_CASH_13",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 4,
+        "tx_count": 4,
+        "total_inflow": 65994.86,
+        "step_span": 1,
+        "fraud_hits": 4
+      },
+      {
+        "account": "C_EXIT_CASH_07",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 4,
+        "tx_count": 4,
+        "total_inflow": 63398.08,
+        "step_span": 1,
+        "fraud_hits": 4
+      },
+      {
+        "account": "C_EXIT_CASH_05",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 4,
+        "tx_count": 4,
+        "total_inflow": 44470.93,
+        "step_span": 1,
+        "fraud_hits": 4
+      },
+      {
+        "account": "M2028",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 5,
+        "tx_count": 5,
+        "total_inflow": 5172.08,
+        "step_span": 15,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1051",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 4,
+        "tx_count": 4,
+        "total_inflow": 4400.4,
+        "step_span": 10,
+        "fraud_hits": 0
+      },
+      {
+        "account": "M2000",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 3,
+        "tx_count": 3,
+        "total_inflow": 3423.16,
+        "step_span": 6,
+        "fraud_hits": 0
+      },
+      {
+        "account": "M2020",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 7,
+        "tx_count": 7,
+        "total_inflow": 2977.28,
+        "step_span": 15,
+        "fraud_hits": 0
+      },
+      {
+        "account": "M2015",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 5,
+        "tx_count": 5,
+        "total_inflow": 2071.57,
+        "step_span": 8,
+        "fraud_hits": 0
+      },
+      {
+        "account": "M2005",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 5,
+        "tx_count": 5,
+        "total_inflow": 1974.87,
+        "step_span": 17,
+        "fraud_hits": 0
+      },
+      {
+        "account": "M2012",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 5,
+        "tx_count": 5,
+        "total_inflow": 1896.48,
+        "step_span": 6,
+        "fraud_hits": 0
+      },
+      {
+        "account": "M2001",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 4,
+        "tx_count": 4,
+        "total_inflow": 1834.2,
+        "step_span": 12,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1049",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 4,
+        "tx_count": 4,
+        "total_inflow": 1715.63,
+        "step_span": 5,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1021",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 3,
+        "tx_count": 3,
+        "total_inflow": 1693.11,
+        "step_span": 5,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1012",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 3,
+        "tx_count": 3,
+        "total_inflow": 1537.38,
+        "step_span": 13,
+        "fraud_hits": 0
+      },
+      {
+        "account": "C1104",
+        "pattern": "fan_in_consolidation",
+        "unique_sources": 3,
+        "tx_count": 3,
+        "total_inflow": 1181.48,
+        "step_span": 4,
+        "fraud_hits": 0
+      }
+    ]
+  },
+  "chronological_paths": [
+    {
+      "origin": "C_MULE_HUB_05",
+      "terminal": "C_EXIT_CASH_05",
+      "hop_count": 2,
+      "total_flow": 76952.36,
+      "min_step": 14,
+      "max_step": 16,
+      "hops": [
+        {
+          "tx_id": "PS-000730",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_2",
+          "step": 14,
+          "amount": 39261.41,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        },
+        {
+          "tx_id": "PS-000731",
+          "from": "C_MULE_05_2",
+          "to": "C_EXIT_CASH_05",
+          "step": 16,
+          "amount": 37690.95,
+          "tx_type": "CASH_OUT",
+          "is_fraud": 1
+        }
+      ]
+    },
+    {
+      "origin": "C_MULE_HUB_05",
+      "terminal": "C_EXIT_CASH_05",
+      "hop_count": 2,
+      "total_flow": 7517.64,
+      "min_step": 15,
+      "max_step": 17,
+      "hops": [
+        {
+          "tx_id": "PS-000728",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_1",
+          "step": 15,
+          "amount": 3835.53,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        },
+        {
+          "tx_id": "PS-000729",
+          "from": "C_MULE_05_1",
+          "to": "C_EXIT_CASH_05",
+          "step": 17,
+          "amount": 3682.11,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      ]
+    },
+    {
+      "origin": "C_MULE_HUB_05",
+      "terminal": "C_EXIT_CASH_05",
+      "hop_count": 2,
+      "total_flow": 4109.94,
+      "min_step": 15,
+      "max_step": 17,
+      "hops": [
+        {
+          "tx_id": "PS-000732",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_3",
+          "step": 15,
+          "amount": 2096.91,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        },
+        {
+          "tx_id": "PS-000733",
+          "from": "C_MULE_05_3",
+          "to": "C_EXIT_CASH_05",
+          "step": 17,
+          "amount": 2013.03,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      ]
+    },
+    {
+      "origin": "C_MULE_HUB_05",
+      "terminal": "C_EXIT_CASH_05",
+      "hop_count": 2,
+      "total_flow": 2214.88,
+      "min_step": 14,
+      "max_step": 16,
+      "hops": [
+        {
+          "tx_id": "PS-000726",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_0",
+          "step": 14,
+          "amount": 1130.04,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        },
+        {
+          "tx_id": "PS-000727",
+          "from": "C_MULE_05_0",
+          "to": "C_EXIT_CASH_05",
+          "step": 16,
+          "amount": 1084.84,
+          "tx_type": "CASH_OUT",
+          "is_fraud": 1
+        }
+      ]
+    },
+    {
+      "origin": "C_MULE_HUB_05",
+      "terminal": "C_MULE_05_2",
+      "hop_count": 1,
+      "total_flow": 39261.41,
+      "min_step": 14,
+      "max_step": 14,
+      "hops": [
+        {
+          "tx_id": "PS-000730",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_2",
+          "step": 14,
+          "amount": 39261.41,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      ]
+    },
+    {
+      "origin": "C_MULE_HUB_05",
+      "terminal": "C_MULE_05_1",
+      "hop_count": 1,
+      "total_flow": 3835.53,
+      "min_step": 15,
+      "max_step": 15,
+      "hops": [
+        {
+          "tx_id": "PS-000728",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_1",
+          "step": 15,
+          "amount": 3835.53,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      ]
+    },
+    {
+      "origin": "C_MULE_HUB_05",
+      "terminal": "C_MULE_05_3",
+      "hop_count": 1,
+      "total_flow": 2096.91,
+      "min_step": 15,
+      "max_step": 15,
+      "hops": [
+        {
+          "tx_id": "PS-000732",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_3",
+          "step": 15,
+          "amount": 2096.91,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      ]
+    },
+    {
+      "origin": "C_MULE_HUB_05",
+      "terminal": "C_MULE_05_0",
+      "hop_count": 1,
+      "total_flow": 1130.04,
+      "min_step": 14,
+      "max_step": 14,
+      "hops": [
+        {
+          "tx_id": "PS-000726",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_0",
+          "step": 14,
+          "amount": 1130.04,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      ]
+    }
+  ],
+  "react_flow": {
+    "nodes": [
+      {
+        "id": "C_VICTIM_05",
+        "data": {
+          "label": "C_VICTIM_05",
+          "total_in": 0.0,
+          "total_out": 46323.88,
+          "fraud_txs": 1,
+          "is_focus": false
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "style": {
+          "background": "#450a0a",
+          "color": "#f8fafc",
+          "border": "1px solid #ef4444",
+          "borderRadius": "10px",
+          "padding": "10px 14px",
+          "fontSize": "12px",
+          "fontWeight": 600,
+          "width": 185
+        }
+      },
+      {
+        "id": "C_MULE_HUB_05",
+        "data": {
+          "label": "C_MULE_HUB_05",
+          "total_in": 46323.88,
+          "total_out": 46323.89,
+          "fraud_txs": 5,
+          "is_focus": true
+        },
+        "position": {
+          "x": 260,
+          "y": 0
+        },
+        "style": {
+          "background": "#064e3b",
+          "color": "#f8fafc",
+          "border": "2px solid #10b981",
+          "borderRadius": "10px",
+          "padding": "10px 14px",
+          "fontSize": "12px",
+          "fontWeight": 600,
+          "width": 185
+        }
+      },
+      {
+        "id": "C_MULE_05_0",
+        "data": {
+          "label": "C_MULE_05_0",
+          "total_in": 1130.04,
+          "total_out": 1084.84,
+          "fraud_txs": 2,
+          "is_focus": false
+        },
+        "position": {
+          "x": 520,
+          "y": 0
+        },
+        "style": {
+          "background": "#450a0a",
+          "color": "#f8fafc",
+          "border": "1px solid #ef4444",
+          "borderRadius": "10px",
+          "padding": "10px 14px",
+          "fontSize": "12px",
+          "fontWeight": 600,
+          "width": 185
+        }
+      },
+      {
+        "id": "C_MULE_05_1",
+        "data": {
+          "label": "C_MULE_05_1",
+          "total_in": 3835.53,
+          "total_out": 3682.11,
+          "fraud_txs": 2,
+          "is_focus": false
+        },
+        "position": {
+          "x": 520,
+          "y": 115
+        },
+        "style": {
+          "background": "#450a0a",
+          "color": "#f8fafc",
+          "border": "1px solid #ef4444",
+          "borderRadius": "10px",
+          "padding": "10px 14px",
+          "fontSize": "12px",
+          "fontWeight": 600,
+          "width": 185
+        }
+      },
+      {
+        "id": "C_MULE_05_2",
+        "data": {
+          "label": "C_MULE_05_2",
+          "total_in": 39261.41,
+          "total_out": 37690.95,
+          "fraud_txs": 2,
+          "is_focus": false
+        },
+        "position": {
+          "x": 520,
+          "y": 230
+        },
+        "style": {
+          "background": "#450a0a",
+          "color": "#f8fafc",
+          "border": "1px solid #ef4444",
+          "borderRadius": "10px",
+          "padding": "10px 14px",
+          "fontSize": "12px",
+          "fontWeight": 600,
+          "width": 185
+        }
+      },
+      {
+        "id": "C_MULE_05_3",
+        "data": {
+          "label": "C_MULE_05_3",
+          "total_in": 2096.91,
+          "total_out": 2013.03,
+          "fraud_txs": 2,
+          "is_focus": false
+        },
+        "position": {
+          "x": 520,
+          "y": 345
+        },
+        "style": {
+          "background": "#450a0a",
+          "color": "#f8fafc",
+          "border": "1px solid #ef4444",
+          "borderRadius": "10px",
+          "padding": "10px 14px",
+          "fontSize": "12px",
+          "fontWeight": 600,
+          "width": 185
+        }
+      },
+      {
+        "id": "C_EXIT_CASH_05",
+        "data": {
+          "label": "C_EXIT_CASH_05",
+          "total_in": 44470.93,
+          "total_out": 0.0,
+          "fraud_txs": 4,
+          "is_focus": false
+        },
+        "position": {
+          "x": 780,
+          "y": 0
+        },
+        "style": {
+          "background": "#450a0a",
+          "color": "#f8fafc",
+          "border": "1px solid #ef4444",
+          "borderRadius": "10px",
+          "padding": "10px 14px",
+          "fontSize": "12px",
+          "fontWeight": 600,
+          "width": 185
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "PS-000730",
+        "source": "C_MULE_HUB_05",
+        "target": "C_MULE_05_2",
+        "label": "$39,261 (t=14)",
+        "animated": true,
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2.2
+        },
+        "data": {
+          "tx_id": "PS-000730",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_2",
+          "step": 14,
+          "amount": 39261.41,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      },
+      {
+        "id": "PS-000731",
+        "source": "C_MULE_05_2",
+        "target": "C_EXIT_CASH_05",
+        "label": "$37,691 (t=16)",
+        "animated": true,
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2.2
+        },
+        "data": {
+          "tx_id": "PS-000731",
+          "from": "C_MULE_05_2",
+          "to": "C_EXIT_CASH_05",
+          "step": 16,
+          "amount": 37690.95,
+          "tx_type": "CASH_OUT",
+          "is_fraud": 1
+        }
+      },
+      {
+        "id": "PS-000728",
+        "source": "C_MULE_HUB_05",
+        "target": "C_MULE_05_1",
+        "label": "$3,836 (t=15)",
+        "animated": true,
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2.2
+        },
+        "data": {
+          "tx_id": "PS-000728",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_1",
+          "step": 15,
+          "amount": 3835.53,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      },
+      {
+        "id": "PS-000729",
+        "source": "C_MULE_05_1",
+        "target": "C_EXIT_CASH_05",
+        "label": "$3,682 (t=17)",
+        "animated": true,
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2.2
+        },
+        "data": {
+          "tx_id": "PS-000729",
+          "from": "C_MULE_05_1",
+          "to": "C_EXIT_CASH_05",
+          "step": 17,
+          "amount": 3682.11,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      },
+      {
+        "id": "PS-000732",
+        "source": "C_MULE_HUB_05",
+        "target": "C_MULE_05_3",
+        "label": "$2,097 (t=15)",
+        "animated": true,
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2.2
+        },
+        "data": {
+          "tx_id": "PS-000732",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_3",
+          "step": 15,
+          "amount": 2096.91,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      },
+      {
+        "id": "PS-000733",
+        "source": "C_MULE_05_3",
+        "target": "C_EXIT_CASH_05",
+        "label": "$2,013 (t=17)",
+        "animated": true,
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2.2
+        },
+        "data": {
+          "tx_id": "PS-000733",
+          "from": "C_MULE_05_3",
+          "to": "C_EXIT_CASH_05",
+          "step": 17,
+          "amount": 2013.03,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      },
+      {
+        "id": "PS-000726",
+        "source": "C_MULE_HUB_05",
+        "target": "C_MULE_05_0",
+        "label": "$1,130 (t=14)",
+        "animated": true,
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2.2
+        },
+        "data": {
+          "tx_id": "PS-000726",
+          "from": "C_MULE_HUB_05",
+          "to": "C_MULE_05_0",
+          "step": 14,
+          "amount": 1130.04,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      },
+      {
+        "id": "PS-000727",
+        "source": "C_MULE_05_0",
+        "target": "C_EXIT_CASH_05",
+        "label": "$1,085 (t=16)",
+        "animated": true,
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2.2
+        },
+        "data": {
+          "tx_id": "PS-000727",
+          "from": "C_MULE_05_0",
+          "to": "C_EXIT_CASH_05",
+          "step": 16,
+          "amount": 1084.84,
+          "tx_type": "CASH_OUT",
+          "is_fraud": 1
+        }
+      },
+      {
+        "id": "PS-000725",
+        "source": "C_VICTIM_05",
+        "target": "C_MULE_HUB_05",
+        "label": "$46,324 (t=13)",
+        "animated": true,
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2.2
+        },
+        "data": {
+          "tx_id": "PS-000725",
+          "from": "C_VICTIM_05",
+          "to": "C_MULE_HUB_05",
+          "step": 13,
+          "amount": 46323.88,
+          "tx_type": "TRANSFER",
+          "is_fraud": 1
+        }
+      }
+    ]
+  }
+}

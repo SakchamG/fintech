@@ -1,0 +1,635 @@
+{
+  "thread_id": "INV-412000c9",
+  "target_account": "C_MULE_HUB_12",
+  "human_approved": false,
+  "status": "awaiting_human_approval",
+  "agent_trace": [
+    {
+      "agent": "Fund Flow Agent",
+      "tool": "analyze_graph",
+      "summary": "Traced 8 chronological multi-hop path(s) from focus account C_MULE_HUB_12.",
+      "timestamp": "2026-12-29T15:00:44.452693+00:00"
+    },
+    {
+      "agent": "Behaviour Analysis Agent",
+      "tool": "get_latest_ml_summary",
+      "summary": "Inspected ML anomaly/SHAP drivers; found 1 top-flagged transaction(s) linked to C_MULE_HUB_12.",
+      "timestamp": "2026-12-29T15:00:44.476604+00:00"
+    },
+    {
+      "agent": "Prediction Agent",
+      "tool": "run_predictive_analysis",
+      "summary": "Obtained pytorch_lstm_mc_dropout dissipation estimate and pytorch_adjacency_gnn graph risk.",
+      "timestamp": "2026-12-29T15:01:14.267379+00:00"
+    },
+    {
+      "agent": "Recovery Agent",
+      "tool": "prioritize_recovery",
+      "summary": "Ranked 98 accounts; top priority is C_EXIT_CASH_12.",
+      "timestamp": "2026-12-29T15:01:14.536410+00:00"
+    },
+    {
+      "agent": "Evidence Verification Agent",
+      "tool": "verify_dataset_references",
+      "summary": "Verified 9 transaction ID(s) and focus account=True against dataset paysim_20261229_143016_019ec6. Zero fabricated refs.",
+      "timestamp": "2026-12-29T15:01:14.577193+00:00"
+    },
+    {
+      "agent": "Human Approval Checkpoint",
+      "tool": "human_review_gate",
+      "summary": "Paused before final report & advisory escalation. Awaiting analyst approval.",
+      "timestamp": "2026-12-29T15:01:14.577382+00:00"
+    }
+  ],
+  "dataset_id": "paysim_20261229_143016_019ec6",
+  "fund_flow": {
+    "focus_account": "C_MULE_HUB_12",
+    "motifs": {
+      "fan_out": [
+        {
+          "account": "C_MULE_HUB_12",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 81266.84,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_00",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 73605.81,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_09",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 70059.38,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_13",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 68744.65,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_07",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 66039.66,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_04",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 65676.07,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_08",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 56663.53,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_11",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 55720.74,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_03",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 51383.27,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_10",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 49965.42,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_05",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 46323.89,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_02",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 43154.66,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_06",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 38548.99,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C_MULE_HUB_01",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 4,
+          "tx_count": 4,
+          "total_outflow": 33243.35,
+          "step_span": 1,
+          "fraud_hits": 5
+        },
+        {
+          "account": "C1102",
+          "pattern": "fan_out_splitting",
+          "unique_targets": 11,
+          "tx_count": 11,
+          "total_outflow": 10331.1,
+          "step_span": 48,
+          "fraud_hits": 0
+        }
+      ],
+      "fan_in": [
+        {
+          "account": "C_EXIT_CASH_12",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 78016.17,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_00",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 70661.57,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_09",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 67257.0,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_13",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 65994.86,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_07",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 63398.08,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_04",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 63049.03,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_08",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 54396.98,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_11",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 53491.91,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_03",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 49327.93,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_10",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 47966.8,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_05",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 44470.93,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_02",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 41428.48,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_06",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 37007.03,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "C_EXIT_CASH_01",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 4,
+          "tx_count": 4,
+          "total_inflow": 31913.62,
+          "step_span": 1,
+          "fraud_hits": 4
+        },
+        {
+          "account": "M2028",
+          "pattern": "fan_in_consolidation",
+          "unique_sources": 15,
+          "tx_count": 15,
+          "total_inflow": 12470.47,
+          "step_span": 66,
+          "fraud_hits": 0
+        }
+      ]
+    },
+    "paths": [
+      {
+        "origin": "C_MULE_HUB_12",
+        "terminal": "C_EXIT_CASH_12",
+        "hop_count": 2,
+        "total_flow": 69969.63,
+        "min_step": 58,
+        "max_step": 60,
+        "hops": [
+          {
+            "tx_id": "PS-000793",
+            "from": "C_MULE_HUB_12",
+            "to": "C_MULE_12_2",
+            "step": 58,
+            "amount": 35698.79,
+            "tx_type": "TRANSFER",
+            "is_fraud": 1
+          },
+          {
+            "tx_id": "PS-000794",
+            "from": "C_MULE_12_2",
+            "to": "C_EXIT_CASH_12",
+            "step": 60,
+            "amount": 34270.84,
+            "tx_type": "CASH_OUT",
+            "is_fraud": 1
+          }
+        ]
+      },
+      {
+        "origin": "C_MULE_HUB_12",
+        "terminal": "C_EXIT_CASH_12",
+        "hop_count": 2,
+        "total_flow": 35461.93,
+        "min_step": 59,
+        "max_step": 61,
+        "hops": [
+          {
+            "tx_id": "PS-000791",
+            "from": "C_MULE_HUB_12",
+            "to": "C_MULE_12_1",
+            "step": 59,
+            "amount": 18092.82,
+            "tx_type": "TRANSFER",
+            "is_fraud": 1
+          },
+          {
+            "tx_id": "PS-000792",
+            "from": "C_MULE_12_1",
+            "to": "C_EXIT_CASH_12",
+            "step": 61,
+            "amount": 17369.11,
+            "tx_type": "TRANSFER",
+            "is_fraud": 1
+          }
+        ]
+      },
+      {
+        "origin": "C_MULE_HUB_12",
+        "terminal": "C_EXIT_CASH_12",
+        "hop_count": 2,
+        "total_flow": 27571.46,
+        "min_step": 58,
+        "max_step": 60,
+        "hops": [
+          {
+            "tx_id": "PS-000789",
+            "from": "C_MULE_HUB_12",
+            "to": "C_MULE_12_0",
+            "step": 58,
+            "amount": 14067.07,
+            "tx_type": "TRANSFER",
+            "is_fraud": 1
+          },
+          {
+            "tx_id": "PS-000790",
+            "from": "C_MULE_12_0",
+            "to": "C_EXIT_CASH_12",
+            "step": 60,
+            "amount": 13504.39,
+            "tx_type": "CASH_OUT",
+            "is_fraud": 1
+          }
+        ]
+      },
+      {
+        "origin": "C_MULE_HUB_12",
+        "terminal": "C_EXIT_CASH_12",
+        "hop_count": 2,
+        "total_flow": 26279.99,
+        "min_step": 59,
+        "max_step": 61,
+        "hops": [
+          {
+            "tx_id": "PS-000795",
+            "from": "C_MULE_HUB_12",
+            "to": "C_MULE_12_3",
+            "step": 59,
+            "amount": 13408.16,
+            "tx_type": "TRANSFER",
+            "is_fraud": 1
+          },
+          {
+            "tx_id": "PS-000796",
+            "from": "C_MULE_12_3",
+            "to": "C_EXIT_CASH_12",
+            "step": 61,
+            "amount": 12871.83,
+            "tx_type": "TRANSFER",
+            "is_fraud": 1
+          }
+        ]
+      },
+      {
+        "origin": "C_MULE_HUB_12",
+        "terminal": "C_MULE_12_2",
+        "hop_count": 1,
+        "total_flow": 35698.79,
+        "min_step": 58,
+        "max_step": 58,
+        "hops": [
+          {
+            "tx_id": "PS-000793",
+            "from": "C_MULE_HUB_12",
+            "to": "C_MULE_12_2",
+            "step": 58,
+            "amount": 35698.79,
+            "tx_type": "TRANSFER",
+            "is_fraud": 1
+          }
+        ]
+      }
+    ]
+  },
+  "behaviour_analysis": {
+    "shap_top_drivers": [
+      {
+        "feature": "dst_balance_spike_ratio",
+        "mean_abs_shap": 0.78905,
+        "normalized_importance": 0.789
+      },
+      {
+        "feature": "src_avg_amount",
+        "mean_abs_shap": 0.18412,
+        "normalized_importance": 0.1841
+      },
+      {
+        "feature": "amount_to_src_bal_ratio",
+        "mean_abs_shap": 0.02434,
+        "normalized_importance": 0.0243
+      },
+      {
+        "feature": "src_balance_drain_pct",
+        "mean_abs_shap": 0.00249,
+        "normalized_importance": 0.0025
+      },
+      {
+        "feature": "log_amount",
+        "mean_abs_shap": 0.0,
+        "normalized_importance": 0.0
+      }
+    ],
+    "flagged_txs": [
+      {
+        "tx_id": "PS-000788",
+        "step": 57,
+        "tx_type": "TRANSFER",
+        "amount": 81266.84,
+        "src_account": "C_VICTIM_12",
+        "dst_account": "C_MULE_HUB_12",
+        "is_fraud": 1,
+        "xgb_score": 0.9979000091552734,
+        "rf_score": 1.0,
+        "anomaly_score": 0.873,
+        "ensemble_risk": 0.9736
+      }
+    ],
+    "xgb_metrics": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pr_auc": 1.0,
+      "roc_auc": 1.0
+    }
+  },
+  "prediction": {
+    "model_backend": "pytorch_lstm_mc_dropout",
+    "gnn_backend": "pytorch_adjacency_gnn",
+    "focus_prediction": {
+      "account": "C1107",
+      "dissipation_probability": 0.1479,
+      "uncertainty_std": 0.0668,
+      "confidence_band": [
+        0.017,
+        0.279
+      ],
+      "estimated_next_outflow": 178.8,
+      "outflow_interval": [
+        109.89,
+        247.71
+      ],
+      "is_estimated": true
+    },
+    "top_gnn_accounts": [
+      {
+        "account": "C_EXIT_CASH_12",
+        "gnn_propagation_risk": 0.8918
+      },
+      {
+        "account": "C_EXIT_CASH_00",
+        "gnn_propagation_risk": 0.8896
+      },
+      {
+        "account": "C_EXIT_CASH_07",
+        "gnn_propagation_risk": 0.8866
+      },
+      {
+        "account": "C_EXIT_CASH_13",
+        "gnn_propagation_risk": 0.8864
+      },
+      {
+        "account": "C_EXIT_CASH_04",
+        "gnn_propagation_risk": 0.8855
+      }
+    ]
+  },
+  "recovery_plan": {
+    "top_recommendations": [
+      {
+        "account": "C_EXIT_CASH_12",
+        "priority_score": 67.59,
+        "tier": "CRITICAL",
+        "observed_inflow": 78016.17,
+        "observed_outflow": 0.0,
+        "observed_net_balance": 78016.17,
+        "estimated_recoverable_amount": 47904.66,
+        "recoverability_score": 0.614,
+        "movement_risk": 0.5575,
+        "evidence_strength": 0.9408,
+        "fraud_tx_hits": 4,
+        "ml_max_risk": 0.953,
+        "rationale": "Observed net trapped balance of $78,016.17 (inflow $78,016.17 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.95).",
+        "amount_labels": {
+          "observed_inflow": "OBSERVED",
+          "observed_outflow": "OBSERVED",
+          "observed_net_balance": "OBSERVED",
+          "estimated_recoverable_amount": "ESTIMATED"
+        }
+      },
+      {
+        "account": "C_EXIT_CASH_00",
+        "priority_score": 65.24,
+        "tier": "CRITICAL",
+        "observed_inflow": 70661.57,
+        "observed_outflow": 0.0,
+        "observed_net_balance": 70661.57,
+        "estimated_recoverable_amount": 43451.64,
+        "recoverability_score": 0.557,
+        "movement_risk": 0.5562,
+        "evidence_strength": 0.9396,
+        "fraud_tx_hits": 4,
+        "ml_max_risk": 0.9508,
+        "rationale": "Observed net trapped balance of $70,661.57 (inflow $70,661.57 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.95).",
+        "amount_labels": {
+          "observed_inflow": "OBSERVED",
+          "observed_outflow": "OBSERVED",
+          "observed_net_balance": "OBSERVED",
+          "estimated_recoverable_amount": "ESTIMATED"
+        }
+      },
+      {
+        "account": "C_EXIT_CASH_09",
+        "priority_score": 64.52,
+        "tier": "HIGH",
+        "observed_inflow": 67257.0,
+        "observed_outflow": 0.0,
+        "observed_net_balance": 67257.0,
+        "estimated_recoverable_amount": 40878.67,
+        "recoverability_score": 0.524,
+        "movement_risk": 0.5665,
+        "evidence_strength": 0.9493,
+        "fraud_tx_hits": 4,
+        "ml_max_risk": 0.9684,
+        "rationale": "Observed net trapped balance of $67,257.00 (inflow $67,257.00 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.97).",
+        "amount_labels": {
+          "observed_inflow": "OBSERVED",
+          "observed_outflow": "OBSERVED",
+          "observed_net_balance": "OBSERVED",
+          "estimated_recoverable_amount": "ESTIMATED"
+        }
+      }
+    ],
+    "total_estimated_recoverable": 490389.07,
+    "advisory_only": true
+  },
+  "evidence_verification": {
+    "verified_tx_ids": [
+      "PS-000788",
+      "PS-000789",
+      "PS-000790",
+      "PS-000791",
+      "PS-000792",
+      "PS-000793",
+      "PS-000794",
+      "PS-000795",
+      "PS-000796"
+    ],
+    "unverified_tx_ids": [],
+    "focus_account_exists": true,
+    "passed": true
+  },
+  "orchestrator": "sequential_state_machine_fallback"
+}

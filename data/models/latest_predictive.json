@@ -1,0 +1,451 @@
+{
+  "dataset_id": "paysim_20261229_174241_745c0f",
+  "generated_at": "2026-12-29T18:16:48.949501+00:00",
+  "model_backend": "pytorch_lstm_mc_dropout",
+  "gnn_backend": "pytorch_adjacency_gnn",
+  "chronological_cutoff_step": 15,
+  "sequence_test_accuracy": 1.0,
+  "predictions": [
+    {
+      "account": "C1052",
+      "dissipation_probability": 0.1309,
+      "uncertainty_std": 0.0339,
+      "confidence_band": [
+        0.064,
+        0.197
+      ],
+      "estimated_next_outflow": 229.58,
+      "outflow_interval": [
+        114.7,
+        344.45
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1102",
+      "dissipation_probability": 0.1296,
+      "uncertainty_std": 0.07,
+      "confidence_band": [
+        0.0,
+        0.267
+      ],
+      "estimated_next_outflow": 284.26,
+      "outflow_interval": [
+        121.59,
+        446.93
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C_MULE_HUB_05",
+      "dissipation_probability": 0.1293,
+      "uncertainty_std": 0.0607,
+      "confidence_band": [
+        0.01,
+        0.248
+      ],
+      "estimated_next_outflow": 281.2,
+      "outflow_interval": [
+        139.29,
+        423.1
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C_MULE_HUB_07",
+      "dissipation_probability": 0.1245,
+      "uncertainty_std": 0.0612,
+      "confidence_band": [
+        0.005,
+        0.245
+      ],
+      "estimated_next_outflow": 322.34,
+      "outflow_interval": [
+        122.54,
+        522.15
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1114",
+      "dissipation_probability": 0.1234,
+      "uncertainty_std": 0.0479,
+      "confidence_band": [
+        0.029,
+        0.217
+      ],
+      "estimated_next_outflow": 285.55,
+      "outflow_interval": [
+        151.45,
+        419.66
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1112",
+      "dissipation_probability": 0.1227,
+      "uncertainty_std": 0.0506,
+      "confidence_band": [
+        0.024,
+        0.222
+      ],
+      "estimated_next_outflow": 300.52,
+      "outflow_interval": [
+        134.24,
+        466.8
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1115",
+      "dissipation_probability": 0.1214,
+      "uncertainty_std": 0.0645,
+      "confidence_band": [
+        0.0,
+        0.248
+      ],
+      "estimated_next_outflow": 362.23,
+      "outflow_interval": [
+        166.39,
+        558.07
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1088",
+      "dissipation_probability": 0.1206,
+      "uncertainty_std": 0.0435,
+      "confidence_band": [
+        0.035,
+        0.206
+      ],
+      "estimated_next_outflow": 216.76,
+      "outflow_interval": [
+        128.59,
+        304.93
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1007",
+      "dissipation_probability": 0.1204,
+      "uncertainty_std": 0.042,
+      "confidence_band": [
+        0.038,
+        0.203
+      ],
+      "estimated_next_outflow": 277.41,
+      "outflow_interval": [
+        83.77,
+        471.05
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1009",
+      "dissipation_probability": 0.1186,
+      "uncertainty_std": 0.0373,
+      "confidence_band": [
+        0.046,
+        0.192
+      ],
+      "estimated_next_outflow": 245.77,
+      "outflow_interval": [
+        166.9,
+        324.63
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1041",
+      "dissipation_probability": 0.1176,
+      "uncertainty_std": 0.0266,
+      "confidence_band": [
+        0.066,
+        0.17
+      ],
+      "estimated_next_outflow": 237.12,
+      "outflow_interval": [
+        152.92,
+        321.32
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1018",
+      "dissipation_probability": 0.1175,
+      "uncertainty_std": 0.0592,
+      "confidence_band": [
+        0.001,
+        0.234
+      ],
+      "estimated_next_outflow": 246.48,
+      "outflow_interval": [
+        88.91,
+        404.05
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1062",
+      "dissipation_probability": 0.1165,
+      "uncertainty_std": 0.0192,
+      "confidence_band": [
+        0.079,
+        0.154
+      ],
+      "estimated_next_outflow": 293.03,
+      "outflow_interval": [
+        131.87,
+        454.19
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C_MULE_HUB_13",
+      "dissipation_probability": 0.116,
+      "uncertainty_std": 0.0423,
+      "confidence_band": [
+        0.033,
+        0.199
+      ],
+      "estimated_next_outflow": 304.92,
+      "outflow_interval": [
+        133.86,
+        475.99
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1092",
+      "dissipation_probability": 0.1153,
+      "uncertainty_std": 0.0233,
+      "confidence_band": [
+        0.07,
+        0.161
+      ],
+      "estimated_next_outflow": 244.7,
+      "outflow_interval": [
+        96.52,
+        392.88
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1014",
+      "dissipation_probability": 0.1137,
+      "uncertainty_std": 0.0349,
+      "confidence_band": [
+        0.045,
+        0.182
+      ],
+      "estimated_next_outflow": 297.21,
+      "outflow_interval": [
+        169.47,
+        424.95
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1070",
+      "dissipation_probability": 0.1136,
+      "uncertainty_std": 0.0337,
+      "confidence_band": [
+        0.048,
+        0.18
+      ],
+      "estimated_next_outflow": 293.37,
+      "outflow_interval": [
+        162.8,
+        423.94
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1035",
+      "dissipation_probability": 0.1133,
+      "uncertainty_std": 0.0408,
+      "confidence_band": [
+        0.033,
+        0.193
+      ],
+      "estimated_next_outflow": 394.47,
+      "outflow_interval": [
+        207.1,
+        581.85
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1072",
+      "dissipation_probability": 0.1128,
+      "uncertainty_std": 0.0329,
+      "confidence_band": [
+        0.048,
+        0.177
+      ],
+      "estimated_next_outflow": 278.11,
+      "outflow_interval": [
+        146.55,
+        409.68
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1118",
+      "dissipation_probability": 0.1124,
+      "uncertainty_std": 0.046,
+      "confidence_band": [
+        0.022,
+        0.203
+      ],
+      "estimated_next_outflow": 236.98,
+      "outflow_interval": [
+        121.51,
+        352.44
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1091",
+      "dissipation_probability": 0.1108,
+      "uncertainty_std": 0.0426,
+      "confidence_band": [
+        0.027,
+        0.194
+      ],
+      "estimated_next_outflow": 329.07,
+      "outflow_interval": [
+        171.46,
+        486.67
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1032",
+      "dissipation_probability": 0.1095,
+      "uncertainty_std": 0.0277,
+      "confidence_band": [
+        0.055,
+        0.164
+      ],
+      "estimated_next_outflow": 359.28,
+      "outflow_interval": [
+        185.98,
+        532.59
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1101",
+      "dissipation_probability": 0.1094,
+      "uncertainty_std": 0.0324,
+      "confidence_band": [
+        0.046,
+        0.173
+      ],
+      "estimated_next_outflow": 287.53,
+      "outflow_interval": [
+        97.19,
+        477.87
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1034",
+      "dissipation_probability": 0.109,
+      "uncertainty_std": 0.0454,
+      "confidence_band": [
+        0.02,
+        0.198
+      ],
+      "estimated_next_outflow": 308.52,
+      "outflow_interval": [
+        163.35,
+        453.68
+      ],
+      "is_estimated": true
+    },
+    {
+      "account": "C1037",
+      "dissipation_probability": 0.108,
+      "uncertainty_std": 0.0439,
+      "confidence_band": [
+        0.022,
+        0.194
+      ],
+      "estimated_next_outflow": 404.39,
+      "outflow_interval": [
+        178.33,
+        630.45
+      ],
+      "is_estimated": true
+    }
+  ],
+  "gnn_high_risk_accounts": [
+    {
+      "account": "C_EXIT_CASH_07",
+      "gnn_propagation_risk": 0.5796
+    },
+    {
+      "account": "C_EXIT_CASH_13",
+      "gnn_propagation_risk": 0.5787
+    },
+    {
+      "account": "C_MULE_07_3",
+      "gnn_propagation_risk": 0.4974
+    },
+    {
+      "account": "C_MULE_13_0",
+      "gnn_propagation_risk": 0.4973
+    },
+    {
+      "account": "C_MULE_07_1",
+      "gnn_propagation_risk": 0.4972
+    },
+    {
+      "account": "C_MULE_13_2",
+      "gnn_propagation_risk": 0.4958
+    },
+    {
+      "account": "C_MULE_07_0",
+      "gnn_propagation_risk": 0.4955
+    },
+    {
+      "account": "C_MULE_07_2",
+      "gnn_propagation_risk": 0.4955
+    },
+    {
+      "account": "C_MULE_13_3",
+      "gnn_propagation_risk": 0.495
+    },
+    {
+      "account": "C_MULE_13_1",
+      "gnn_propagation_risk": 0.4943
+    },
+    {
+      "account": "C_EXIT_CASH_05",
+      "gnn_propagation_risk": 0.4932
+    },
+    {
+      "account": "C_MULE_05_2",
+      "gnn_propagation_risk": 0.4288
+    },
+    {
+      "account": "C_MULE_05_1",
+      "gnn_propagation_risk": 0.4239
+    },
+    {
+      "account": "C_MULE_05_3",
+      "gnn_propagation_risk": 0.4227
+    },
+    {
+      "account": "C_MULE_05_0",
+      "gnn_propagation_risk": 0.4214
+    }
+  ],
+  "limitations": [
+    "All predicted next-outflow amounts and dissipation probabilities are model estimates with MC-dropout uncertainty intervals, not guaranteed future outcomes.",
+    "Chronological cutoff prevents future-data leakage during training."
+  ]
+}

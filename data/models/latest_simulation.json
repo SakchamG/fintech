@@ -1,0 +1,193 @@
+{
+  "is_synthetic_simulation": true,
+  "seed": 42,
+  "parameters": {
+    "initial_fraud_amount": 100000.0,
+    "num_mules": 5,
+    "dissipation_half_life_hours": 4.5,
+    "timely_delay_hours": 1.5,
+    "delayed_delay_hours": 8.0,
+    "selected_strategy": "hybrid_priority_freeze"
+  },
+  "outcomes": {
+    "timely_simulated_preserved": 65712.3,
+    "timely_preserved_pct": 65.71,
+    "delayed_simulated_preserved": 16846.85,
+    "delayed_preserved_pct": 16.85,
+    "no_intervention_preserved": 4000.0,
+    "timely_advantage_over_delayed": 48865.45
+  },
+  "timing_scenarios": [
+    {
+      "label": "Immediate (0h)",
+      "delay_hours": 0.0,
+      "simulated_preserved": 87999.99,
+      "simulated_preserved_pct": 88.0
+    },
+    {
+      "label": "After 30 mins (0.5h)",
+      "delay_hours": 0.5,
+      "simulated_preserved": 79830.23,
+      "simulated_preserved_pct": 79.83
+    },
+    {
+      "label": "After 2 hours (2h)",
+      "delay_hours": 2.0,
+      "simulated_preserved": 59626.98,
+      "simulated_preserved_pct": 59.63
+    },
+    {
+      "label": "After 24 hours (24h)",
+      "delay_hours": 24.0,
+      "simulated_preserved": 798.21,
+      "simulated_preserved_pct": 0.8
+    }
+  ],
+  "synthetic_mule_breakdown": [
+    {
+      "account": "SYN_MULE_01",
+      "allocated_amount": 32092.95,
+      "velocity_factor": 1.38
+    },
+    {
+      "account": "SYN_MULE_02",
+      "allocated_amount": 31184.99,
+      "velocity_factor": 1.23
+    },
+    {
+      "account": "SYN_MULE_03",
+      "allocated_amount": 31833.35,
+      "velocity_factor": 1.25
+    },
+    {
+      "account": "SYN_MULE_04",
+      "allocated_amount": 3734.88,
+      "velocity_factor": 0.79
+    },
+    {
+      "account": "SYN_MULE_05",
+      "allocated_amount": 1153.82,
+      "velocity_factor": 1.02
+    }
+  ],
+  "timeline_curve": [
+    {
+      "hour": 0,
+      "hybrid_priority_freeze": 87999.99,
+      "freeze_hub_first": 91999.99,
+      "freeze_exit_nodes": 67999.99,
+      "no_intervention": 100000.0
+    },
+    {
+      "hour": 2,
+      "hybrid_priority_freeze": 59626.98,
+      "freeze_hub_first": 62337.3,
+      "freeze_exit_nodes": 46075.4,
+      "no_intervention": 49658.53
+    },
+    {
+      "hour": 4,
+      "hybrid_priority_freeze": 40459.75,
+      "freeze_hub_first": 42298.83,
+      "freeze_exit_nodes": 31264.35,
+      "no_intervention": 24659.7
+    },
+    {
+      "hour": 6,
+      "hybrid_priority_freeze": 27496.67,
+      "freeze_hub_first": 28746.52,
+      "freeze_exit_nodes": 21247.43,
+      "no_intervention": 12245.64
+    },
+    {
+      "hour": 8,
+      "hybrid_priority_freeze": 18718.73,
+      "freeze_hub_first": 19569.58,
+      "freeze_exit_nodes": 14464.47,
+      "no_intervention": 6081.01
+    },
+    {
+      "hour": 10,
+      "hybrid_priority_freeze": 12766.79,
+      "freeze_hub_first": 13347.09,
+      "freeze_exit_nodes": 9865.24,
+      "no_intervention": 3019.74
+    },
+    {
+      "hour": 12,
+      "hybrid_priority_freeze": 8725.14,
+      "freeze_hub_first": 9121.74,
+      "freeze_exit_nodes": 6742.16,
+      "no_intervention": 1499.56
+    },
+    {
+      "hour": 14,
+      "hybrid_priority_freeze": 5976.32,
+      "freeze_hub_first": 6247.97,
+      "freeze_exit_nodes": 4618.06,
+      "no_intervention": 744.66
+    },
+    {
+      "hour": 16,
+      "hybrid_priority_freeze": 4103.51,
+      "freeze_hub_first": 4290.03,
+      "freeze_exit_nodes": 3170.89,
+      "no_intervention": 369.79
+    },
+    {
+      "hour": 18,
+      "hybrid_priority_freeze": 2825.12,
+      "freeze_hub_first": 2953.53,
+      "freeze_exit_nodes": 2183.05,
+      "no_intervention": 183.63
+    },
+    {
+      "hour": 20,
+      "hybrid_priority_freeze": 1950.66,
+      "freeze_hub_first": 2039.32,
+      "freeze_exit_nodes": 1507.33,
+      "no_intervention": 91.19
+    },
+    {
+      "hour": 22,
+      "hybrid_priority_freeze": 1351.13,
+      "freeze_hub_first": 1412.55,
+      "freeze_exit_nodes": 1044.06,
+      "no_intervention": 45.28
+    },
+    {
+      "hour": 24,
+      "hybrid_priority_freeze": 939.08,
+      "freeze_hub_first": 981.76,
+      "freeze_exit_nodes": 725.65,
+      "no_intervention": 22.49
+    }
+  ],
+  "strategies_comparison": [
+    {
+      "strategy": "freeze_hub_first",
+      "timely_preserved": 68699.23,
+      "delayed_preserved": 17612.62,
+      "timely_recovery_rate": 68.7
+    },
+    {
+      "strategy": "hybrid_priority_freeze",
+      "timely_preserved": 65712.3,
+      "delayed_preserved": 16846.85,
+      "timely_recovery_rate": 65.7
+    },
+    {
+      "strategy": "freeze_high_velocity_mules",
+      "timely_preserved": 58245.0,
+      "delayed_preserved": 14932.44,
+      "timely_recovery_rate": 58.2
+    },
+    {
+      "strategy": "freeze_exit_nodes",
+      "timely_preserved": 50777.69,
+      "delayed_preserved": 13018.02,
+      "timely_recovery_rate": 50.8
+    }
+  ],
+  "disclaimer": "SIMULATED OUTCOME: Generated from synthetic multi-account dissipation model with fixed random seed for reproducibility. Not actual bank recoveries."
+}

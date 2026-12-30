@@ -1,0 +1,39 @@
+{
+  "documents": [
+    {
+      "doc_name": "fatf_mule_layering_red_flags.md",
+      "size_bytes": 523,
+      "chunk_count": 1
+    },
+    {
+      "doc_name": "fincen_rapid_recovery_guideline.md",
+      "size_bytes": 745,
+      "chunk_count": 1
+    },
+    {
+      "doc_name": "synthetic_case_playbook_01.md",
+      "size_bytes": 582,
+      "chunk_count": 1
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "0dbbb073fe",
+      "doc_name": "fatf_mule_layering_red_flags.md",
+      "chunk_index": 0,
+      "text": "# FATF Money Mule & Layering Red Flags - Fan-Out Splitting: A single compromised or hub account rapidly distributes incoming stolen funds across 3 or more secondary mule accounts in smaller tranches to evade threshold alerts. - Fan-In Consolidation: Multiple mule accounts transfer funds into a single exit or cash-out account within a narrow time window. - Pass-Through Velocity: Mule accounts typically exhibit near-zero prior balance, sudden large inflows, and immediate 90%+ balance drain via TRANSFER or CASH_OUT."
+    },
+    {
+      "chunk_id": "13bb181408",
+      "doc_name": "fincen_rapid_recovery_guideline.md",
+      "chunk_index": 0,
+      "text": "# Financial Fraud Rapid Recovery & Asset Freeze Guidelines 1. Human-in-the-Loop Authorization: Automated fraud detection platforms may recommend account holds or recovery prioritisation, but a qualified compliance officer or investigator must review and approve any freeze or recall request. 2. Golden Window of Recovery: Funds transferred through unauthorized ACH, wire, or instant payment rails dissipate rapidly across mule networks. Interventions initiated within the first 2 hours preserve significantly higher balances than delayed interventions after 8+ hours. 3. Evidence Preservation: Every SAR or asset-hold escalation must cite exact transaction IDs, timestamps, source/destination account identifiers, and observed net balances."
+    },
+    {
+      "chunk_id": "bf5e1aea15",
+      "doc_name": "synthetic_case_playbook_01.md",
+      "chunk_index": 0,
+      "text": "# RecoverAI Synthetic Case Study #01: Multi-Hop Mule Ring In synthetic benchmark scenarios (PaySim / AMLSim), fraud rings frequently route funds from a victim account through an intermediate Mule Hub, split across 4 mule accounts, and consolidate at an exit cash-out node. Recommended investigative steps: 1. Reconstruct chronological multi-hop paths (t_0 <= t_1 <= t_2). 2. Rank accounts with remaining observed net balance and high dissipation risk. 3. Cross-check SHAP feature drivers (balance drain ratio, zero prior destination balance) before recommending hold actions."
+    }
+  ]
+}

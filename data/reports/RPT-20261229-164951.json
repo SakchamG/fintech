@@ -1,0 +1,380 @@
+{
+  "report_id": "RPT-20261229-164951",
+  "created_at": "2026-12-29T16:49:51.581361+00:00",
+  "generation_mode": "demo_mode_grounded",
+  "focus_account": "C_VICTIM_04",
+  "dataset_id": "paysim_20261229_164948_7b0fa6",
+  "verified_tx_ids": [
+    "PS-000461",
+    "PS-000462",
+    "PS-000463",
+    "PS-000464",
+    "PS-000465",
+    "PS-000466",
+    "PS-000467",
+    "PS-000468",
+    "PS-000469"
+  ],
+  "report": {
+    "title": "RecoverAI Investigation Report \u2014 Focus Account C_VICTIM_04",
+    "executive_summary": "[OBS] Investigation of dataset 'paysim_20261229_164948_7b0fa6' (paysim synthetic schema) centred on account C_VICTIM_04 across 1 observed transactions totalling $86,430.99 (refs: PS-000461). [MODEL:XGBoost] Achieved test F1=1.000 under chronological split. [ADVISORY] Human compliance review is required before any hold or recall action.",
+    "account_relationship_summary": "[GRAPH] NetworkX temporal analysis around C_VICTIM_04 detected 15 fan-out splitting hub(s) and 15 fan-in consolidation node(s), with 3 reconstructed chronological multi-hop path(s).",
+    "evidence_based_explanations": [
+      "[OBS] Verified transaction references: PS-000461.",
+      "[MODEL:SHAP] Primary behavioural risk drivers: dst_balance_spike_ratio (0.70), src_avg_amount (0.21), is_zero_dest_before (0.05).",
+      "[MODEL:PredictiveAI] Estimated dissipation probability for C_MULE_HUB_00 is 0.14 (95% band [0.065, 0.222]), with estimated next outflow $192.14."
+    ],
+    "recovery_priority_explanations": [
+      "[MODEL:RecoveryRank] C_EXIT_CASH_04 scored 66.28/100 (CRITICAL) \u2014 Observed net balance: $82,973.74; Estimated recoverable: $53,401.90. Rationale: Observed net trapped balance of $82,973.74 (inflow $82,973.74 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.88).",
+      "[MODEL:RecoveryRank] C_EXIT_CASH_01 scored 65.45/100 (CRITICAL) \u2014 Observed net balance: $80,310.88; Estimated recoverable: $51,688.08. Rationale: Observed net trapped balance of $80,310.88 (inflow $80,310.88 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.88).",
+      "[MODEL:RecoveryRank] C_EXIT_CASH_02 scored 62.55/100 (HIGH) \u2014 Observed net balance: $70,953.01; Estimated recoverable: $45,665.36. Rationale: Observed net trapped balance of $70,953.01 (inflow $70,953.01 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.88)."
+    ],
+    "recommended_human_actions": [
+      "Review and verify observed transactions (PS-000461) in core banking ledger before placing an advisory hold.",
+      "Escalate top-ranked CRITICAL/HIGH accounts to Fraud Operations for manual freeze/recall authorization.",
+      "Preserve full audit trail and run Recovery Simulator scenarios to benchmark intervention timing."
+    ],
+    "confidence_and_limitations": [
+      "All dataset records in PaySim/AMLSim are synthetic benchmarks; production deployment requires live core-banking validation.",
+      "Estimated recoverable amounts and dissipation probabilities carry model uncertainty and are not guaranteed outcomes.",
+      "Generated in offline Demo Mode (deterministic evidence-grounded template; set GEMINI_API_KEY and DEMO_MODE=false for live Gemini synthesis)."
+    ]
+  },
+  "evidence_bundle": {
+    "dataset_id": "paysim_20261229_164948_7b0fa6",
+    "schema_type": "paysim",
+    "focus_account": "C_VICTIM_04",
+    "observed_transactions": [
+      {
+        "tx_id": "PS-000461",
+        "step": 29,
+        "type": "TRANSFER",
+        "amount": 86430.99,
+        "src": "C_VICTIM_04",
+        "dst": "C_MULE_HUB_04",
+        "is_fraud": 1
+      }
+    ],
+    "ml_metrics": {
+      "xgboost": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "pr_auc": 1.0,
+        "roc_auc": 1.0
+      },
+      "random_forest": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "pr_auc": 1.0,
+        "roc_auc": 1.0
+      },
+      "isolation_forest": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "pr_auc": 0.622,
+        "roc_auc": 0.9878
+      }
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "dst_balance_spike_ratio",
+        "mean_abs_shap": 0.70297,
+        "normalized_importance": 0.703
+      },
+      {
+        "feature": "src_avg_amount",
+        "mean_abs_shap": 0.2104,
+        "normalized_importance": 0.2104
+      },
+      {
+        "feature": "is_zero_dest_before",
+        "mean_abs_shap": 0.04918,
+        "normalized_importance": 0.0492
+      },
+      {
+        "feature": "amount_to_src_bal_ratio",
+        "mean_abs_shap": 0.0196,
+        "normalized_importance": 0.0196
+      },
+      {
+        "feature": "src_balance_drain_pct",
+        "mean_abs_shap": 0.0108,
+        "normalized_importance": 0.0108
+      }
+    ],
+    "graph_motifs": {
+      "fan_out_count": 15,
+      "fan_in_count": 15,
+      "sample_paths": [
+        {
+          "origin": "C_VICTIM_04",
+          "terminal": "C_EXIT_CASH_04",
+          "hop_count": 3,
+          "total_flow": 183311.85,
+          "min_step": 29,
+          "max_step": 33,
+          "hops": [
+            {
+              "tx_id": "PS-000461",
+              "from": "C_VICTIM_04",
+              "to": "C_MULE_HUB_04",
+              "step": 29,
+              "amount": 86430.99,
+              "tx_type": "TRANSFER",
+              "is_fraud": 1
+            },
+            {
+              "tx_id": "PS-000468",
+              "from": "C_MULE_HUB_04",
+              "to": "C_MULE_04_3",
+              "step": 31,
+              "amount": 49429.01,
+              "tx_type": "TRANSFER",
+              "is_fraud": 1
+            },
+            {
+              "tx_id": "PS-000469",
+              "from": "C_MULE_04_3",
+              "to": "C_EXIT_CASH_04",
+              "step": 33,
+              "amount": 47451.85,
+              "tx_type": "TRANSFER",
+              "is_fraud": 1
+            }
+          ]
+        },
+        {
+          "origin": "C_VICTIM_04",
+          "terminal": "C_EXIT_CASH_04",
+          "hop_count": 3,
+          "total_flow": 149305.48,
+          "min_step": 29,
+          "max_step": 32,
+          "hops": [
+            {
+              "tx_id": "PS-000461",
+              "from": "C_VICTIM_04",
+              "to": "C_MULE_HUB_04",
+              "step": 29,
+              "amount": 86430.99,
+              "tx_type": "TRANSFER",
+              "is_fraud": 1
+            },
+            {
+              "tx_id": "PS-000466",
+              "from": "C_MULE_HUB_04",
+              "to": "C_MULE_04_2",
+              "step": 30,
+              "amount": 32078.82,
+              "tx_type": "TRANSFER",
+              "is_fraud": 1
+            },
+            {
+              "tx_id": "PS-000467",
+              "from": "C_MULE_04_2",
+              "to": "C_EXIT_CASH_04",
+              "step": 32,
+              "amount": 30795.67,
+              "tx_type": "CASH_OUT",
+              "is_fraud": 1
+            }
+          ]
+        },
+        {
+          "origin": "C_VICTIM_04",
+          "terminal": "C_EXIT_CASH_04",
+          "hop_count": 3,
+          "total_flow": 94004.7,
+          "min_step": 29,
+          "max_step": 32,
+          "hops": [
+            {
+              "tx_id": "PS-000461",
+              "from": "C_VICTIM_04",
+              "to": "C_MULE_HUB_04",
+              "step": 29,
+              "amount": 86430.99,
+              "tx_type": "TRANSFER",
+              "is_fraud": 1
+            },
+            {
+              "tx_id": "PS-000462",
+              "from": "C_MULE_HUB_04",
+              "to": "C_MULE_04_0",
+              "step": 30,
+              "amount": 3864.14,
+              "tx_type": "TRANSFER",
+              "is_fraud": 1
+            },
+            {
+              "tx_id": "PS-000463",
+              "from": "C_MULE_04_0",
+              "to": "C_EXIT_CASH_04",
+              "step": 32,
+              "amount": 3709.57,
+              "tx_type": "CASH_OUT",
+              "is_fraud": 1
+            }
+          ]
+        }
+      ]
+    },
+    "predictive_estimates": [
+      {
+        "account": "C_MULE_HUB_00",
+        "dissipation_probability": 0.1431,
+        "uncertainty_std": 0.0401,
+        "confidence_band": [
+          0.065,
+          0.222
+        ],
+        "estimated_next_outflow": 192.14,
+        "outflow_interval": [
+          117.34,
+          266.94
+        ],
+        "is_estimated": true
+      },
+      {
+        "account": "C1050",
+        "dissipation_probability": 0.1373,
+        "uncertainty_std": 0.0684,
+        "confidence_band": [
+          0.003,
+          0.271
+        ],
+        "estimated_next_outflow": 269.64,
+        "outflow_interval": [
+          101.89,
+          437.39
+        ],
+        "is_estimated": true
+      },
+      {
+        "account": "C1044",
+        "dissipation_probability": 0.1335,
+        "uncertainty_std": 0.0297,
+        "confidence_band": [
+          0.075,
+          0.192
+        ],
+        "estimated_next_outflow": 209.34,
+        "outflow_interval": [
+          100.46,
+          318.23
+        ],
+        "is_estimated": true
+      }
+    ],
+    "recovery_priorities": [
+      {
+        "account": "C_EXIT_CASH_04",
+        "priority_score": 66.28,
+        "tier": "CRITICAL",
+        "observed_inflow": 82973.74,
+        "observed_outflow": 0.0,
+        "observed_net_balance": 82973.74,
+        "estimated_recoverable_amount": 53401.9,
+        "recoverability_score": 0.6436,
+        "movement_risk": 0.5148,
+        "evidence_strength": 0.9007,
+        "fraud_tx_hits": 4,
+        "ml_max_risk": 0.88,
+        "rationale": "Observed net trapped balance of $82,973.74 (inflow $82,973.74 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.88).",
+        "amount_labels": {
+          "observed_inflow": "OBSERVED",
+          "observed_outflow": "OBSERVED",
+          "observed_net_balance": "OBSERVED",
+          "estimated_recoverable_amount": "ESTIMATED"
+        }
+      },
+      {
+        "account": "C_EXIT_CASH_01",
+        "priority_score": 65.45,
+        "tier": "CRITICAL",
+        "observed_inflow": 80310.88,
+        "observed_outflow": 0.0,
+        "observed_net_balance": 80310.88,
+        "estimated_recoverable_amount": 51688.08,
+        "recoverability_score": 0.6229,
+        "movement_risk": 0.5148,
+        "evidence_strength": 0.9007,
+        "fraud_tx_hits": 4,
+        "ml_max_risk": 0.88,
+        "rationale": "Observed net trapped balance of $80,310.88 (inflow $80,310.88 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.88).",
+        "amount_labels": {
+          "observed_inflow": "OBSERVED",
+          "observed_outflow": "OBSERVED",
+          "observed_net_balance": "OBSERVED",
+          "estimated_recoverable_amount": "ESTIMATED"
+        }
+      },
+      {
+        "account": "C_EXIT_CASH_02",
+        "priority_score": 62.55,
+        "tier": "HIGH",
+        "observed_inflow": 70953.01,
+        "observed_outflow": 0.0,
+        "observed_net_balance": 70953.01,
+        "estimated_recoverable_amount": 45665.36,
+        "recoverability_score": 0.5504,
+        "movement_risk": 0.5148,
+        "evidence_strength": 0.9007,
+        "fraud_tx_hits": 4,
+        "ml_max_risk": 0.88,
+        "rationale": "Observed net trapped balance of $70,953.01 (inflow $70,953.01 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.88).",
+        "amount_labels": {
+          "observed_inflow": "OBSERVED",
+          "observed_outflow": "OBSERVED",
+          "observed_net_balance": "OBSERVED",
+          "estimated_recoverable_amount": "ESTIMATED"
+        }
+      },
+      {
+        "account": "C_EXIT_CASH_08",
+        "priority_score": 59.96,
+        "tier": "HIGH",
+        "observed_inflow": 62594.03,
+        "observed_outflow": 0.0,
+        "observed_net_balance": 62594.03,
+        "estimated_recoverable_amount": 40285.52,
+        "recoverability_score": 0.4855,
+        "movement_risk": 0.5148,
+        "evidence_strength": 0.9007,
+        "fraud_tx_hits": 4,
+        "ml_max_risk": 0.88,
+        "rationale": "Observed net trapped balance of $62,594.03 (inflow $62,594.03 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.88).",
+        "amount_labels": {
+          "observed_inflow": "OBSERVED",
+          "observed_outflow": "OBSERVED",
+          "observed_net_balance": "OBSERVED",
+          "estimated_recoverable_amount": "ESTIMATED"
+        }
+      },
+      {
+        "account": "C_EXIT_CASH_00",
+        "priority_score": 57.38,
+        "tier": "HIGH",
+        "observed_inflow": 54296.02,
+        "observed_outflow": 0.0,
+        "observed_net_balance": 54296.02,
+        "estimated_recoverable_amount": 34944.92,
+        "recoverability_score": 0.4212,
+        "movement_risk": 0.5148,
+        "evidence_strength": 0.9007,
+        "fraud_tx_hits": 4,
+        "ml_max_risk": 0.88,
+        "rationale": "Observed net trapped balance of $54,296.02 (inflow $54,296.02 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.88).",
+        "amount_labels": {
+          "observed_inflow": "OBSERVED",
+          "observed_outflow": "OBSERVED",
+          "observed_net_balance": "OBSERVED",
+          "estimated_recoverable_amount": "ESTIMATED"
+        }
+      }
+    ]
+  }
+}

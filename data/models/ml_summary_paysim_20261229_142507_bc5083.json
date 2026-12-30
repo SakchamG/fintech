@@ -1,0 +1,365 @@
+{
+  "dataset_id": "paysim_20261229_142507_bc5083",
+  "trained_at": "2026-12-29T14:25:07.926478+00:00",
+  "train_rows": 345,
+  "test_rows": 116,
+  "split_strategy": "chronological_75_25_no_future_leakage",
+  "metrics": {
+    "xgboost": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pr_auc": 0.0,
+      "roc_auc": 0.5
+    },
+    "random_forest": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pr_auc": 0.0,
+      "roc_auc": 0.5
+    },
+    "isolation_forest": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pr_auc": 0.0,
+      "roc_auc": 0.5
+    }
+  },
+  "shap_method": "tree_feature_importance_fallback",
+  "shap_importance": [
+    {
+      "feature": "log_amount",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "amount_to_src_bal_ratio",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "src_balance_drain_pct",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "dst_balance_spike_ratio",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "is_transfer",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "is_cash_out",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "is_zero_dest_before",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "hour_mod_24",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "src_tx_count",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "src_unique_dst",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "dst_unique_src",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "src_avg_amount",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    },
+    {
+      "feature": "amount_vs_src_avg",
+      "mean_abs_shap": 0.07692,
+      "normalized_importance": 0.0769
+    }
+  ],
+  "mlflow_run_id": null,
+  "top_flagged_transactions": [
+    {
+      "tx_id": "PS-000436",
+      "step": 29,
+      "tx_type": "CASH_OUT",
+      "amount": 112.97,
+      "src_account": "C_MULE_01_0",
+      "dst_account": "C_EXIT_CASH_01",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 1.0,
+      "ensemble_risk": 0.2625
+    },
+    {
+      "tx_id": "PS-000434",
+      "step": 26,
+      "tx_type": "TRANSFER",
+      "amount": 83657.16,
+      "src_account": "C_VICTIM_01",
+      "dst_account": "C_MULE_HUB_01",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.8936,
+      "ensemble_risk": 0.2412
+    },
+    {
+      "tx_id": "PS-000439",
+      "step": 27,
+      "tx_type": "TRANSFER",
+      "amount": 52112.56,
+      "src_account": "C_MULE_HUB_01",
+      "dst_account": "C_MULE_01_2",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.8782,
+      "ensemble_risk": 0.2381
+    },
+    {
+      "tx_id": "PS-000050",
+      "step": 57,
+      "tx_type": "PAYMENT",
+      "amount": 5975.91,
+      "src_account": "C1102",
+      "dst_account": "M2014",
+      "is_fraud": 0,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.8765,
+      "ensemble_risk": 0.2378
+    },
+    {
+      "tx_id": "PS-000440",
+      "step": 29,
+      "tx_type": "CASH_OUT",
+      "amount": 50028.06,
+      "src_account": "C_MULE_01_2",
+      "dst_account": "C_EXIT_CASH_01",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.8707,
+      "ensemble_risk": 0.2366
+    },
+    {
+      "tx_id": "PS-000449",
+      "step": 15,
+      "tx_type": "CASH_OUT",
+      "amount": 4938.97,
+      "src_account": "C_MULE_02_2",
+      "dst_account": "C_EXIT_CASH_02",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.8626,
+      "ensemble_risk": 0.235
+    },
+    {
+      "tx_id": "PS-000443",
+      "step": 12,
+      "tx_type": "TRANSFER",
+      "amount": 73909.38,
+      "src_account": "C_VICTIM_02",
+      "dst_account": "C_MULE_HUB_02",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.8397,
+      "ensemble_risk": 0.2304
+    },
+    {
+      "tx_id": "PS-000452",
+      "step": 19,
+      "tx_type": "TRANSFER",
+      "amount": 49902.19,
+      "src_account": "C_VICTIM_03",
+      "dst_account": "C_MULE_HUB_03",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.8395,
+      "ensemble_risk": 0.2304
+    },
+    {
+      "tx_id": "PS-000427",
+      "step": 10,
+      "tx_type": "CASH_OUT",
+      "amount": 7211.69,
+      "src_account": "C_MULE_00_0",
+      "dst_account": "C_EXIT_CASH_00",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.8048,
+      "ensemble_risk": 0.2234
+    },
+    {
+      "tx_id": "PS-000435",
+      "step": 27,
+      "tx_type": "TRANSFER",
+      "amount": 117.68,
+      "src_account": "C_MULE_HUB_01",
+      "dst_account": "C_MULE_01_0",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.797,
+      "ensemble_risk": 0.2219
+    },
+    {
+      "tx_id": "PS-000425",
+      "step": 7,
+      "tx_type": "TRANSFER",
+      "amount": 56558.36,
+      "src_account": "C_VICTIM_00",
+      "dst_account": "C_MULE_HUB_00",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.7931,
+      "ensemble_risk": 0.2211
+    },
+    {
+      "tx_id": "PS-000456",
+      "step": 23,
+      "tx_type": "TRANSFER",
+      "amount": 4883.28,
+      "src_account": "C_MULE_03_1",
+      "dst_account": "C_EXIT_CASH_03",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.7659,
+      "ensemble_risk": 0.2156
+    },
+    {
+      "tx_id": "PS-000458",
+      "step": 22,
+      "tx_type": "CASH_OUT",
+      "amount": 16176.31,
+      "src_account": "C_MULE_03_2",
+      "dst_account": "C_EXIT_CASH_03",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.7539,
+      "ensemble_risk": 0.2133
+    },
+    {
+      "tx_id": "PS-000454",
+      "step": 22,
+      "tx_type": "CASH_OUT",
+      "amount": 18007.67,
+      "src_account": "C_MULE_03_0",
+      "dst_account": "C_EXIT_CASH_03",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.7519,
+      "ensemble_risk": 0.2128
+    },
+    {
+      "tx_id": "PS-000438",
+      "step": 30,
+      "tx_type": "TRANSFER",
+      "amount": 4132.75,
+      "src_account": "C_MULE_01_1",
+      "dst_account": "C_EXIT_CASH_01",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.7483,
+      "ensemble_risk": 0.2121
+    },
+    {
+      "tx_id": "PS-000431",
+      "step": 10,
+      "tx_type": "CASH_OUT",
+      "amount": 21628.36,
+      "src_account": "C_MULE_00_2",
+      "dst_account": "C_EXIT_CASH_00",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.7366,
+      "ensemble_risk": 0.2098
+    },
+    {
+      "tx_id": "PS-000460",
+      "step": 23,
+      "tx_type": "TRANSFER",
+      "amount": 8838.84,
+      "src_account": "C_MULE_03_3",
+      "dst_account": "C_EXIT_CASH_03",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.7202,
+      "ensemble_risk": 0.2065
+    },
+    {
+      "tx_id": "PS-000144",
+      "step": 22,
+      "tx_type": "PAYMENT",
+      "amount": 1194.74,
+      "src_account": "C1088",
+      "dst_account": "M2003",
+      "is_fraud": 0,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.7096,
+      "ensemble_risk": 0.2044
+    },
+    {
+      "tx_id": "PS-000437",
+      "step": 28,
+      "tx_type": "TRANSFER",
+      "amount": 4304.95,
+      "src_account": "C_MULE_HUB_01",
+      "dst_account": "C_MULE_01_1",
+      "is_fraud": 1,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.7026,
+      "ensemble_risk": 0.203
+    },
+    {
+      "tx_id": "PS-000216",
+      "step": 1,
+      "tx_type": "TRANSFER",
+      "amount": 1962.39,
+      "src_account": "C1067",
+      "dst_account": "C1046",
+      "is_fraud": 0,
+      "xgb_score": 0.0781,
+      "rf_score": 0.0781,
+      "anomaly_score": 0.6988,
+      "ensemble_risk": 0.2022
+    }
+  ],
+  "limitations": [
+    "Supervised metrics depend on dataset fraud labels; synthetic PaySim/AMLSim patterns may differ from production bank rails.",
+    "SHAP values explain model associations, not causal proof of intent."
+  ]
+}

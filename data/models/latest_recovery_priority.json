@@ -1,0 +1,452 @@
+{
+  "dataset_id": "paysim_20261229_174241_745c0f",
+  "generated_at": "2026-12-29T18:40:55.186122+00:00",
+  "formula": "priority_score = 100 * (0.40 * recoverability + 0.35 * movement_risk + 0.25 * evidence_strength)",
+  "total_ranked_accounts": 21,
+  "total_observed_net_at_risk": 181108.2,
+  "total_estimated_recoverable": 109846.65,
+  "ranked_accounts": [
+    {
+      "account": "C_EXIT_CASH_13",
+      "priority_score": 68.07,
+      "tier": "CRITICAL",
+      "observed_inflow": 65994.86,
+      "observed_outflow": 0.0,
+      "observed_net_balance": 65994.86,
+      "estimated_recoverable_amount": 39812.19,
+      "recoverability_score": 0.6033,
+      "movement_risk": 0.5731,
+      "evidence_strength": 0.9554,
+      "fraud_tx_hits": 4,
+      "ml_max_risk": 0.9796,
+      "rationale": "Observed net trapped balance of $65,994.86 (inflow $65,994.86 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.98).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_EXIT_CASH_07",
+      "priority_score": 66.67,
+      "tier": "CRITICAL",
+      "observed_inflow": 63398.08,
+      "observed_outflow": 0.0,
+      "observed_net_balance": 63398.08,
+      "estimated_recoverable_amount": 38872.15,
+      "recoverability_score": 0.589,
+      "movement_risk": 0.5588,
+      "evidence_strength": 0.942,
+      "fraud_tx_hits": 4,
+      "ml_max_risk": 0.9552,
+      "rationale": "Observed net trapped balance of $63,398.08 (inflow $63,398.08 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.96).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_EXIT_CASH_05",
+      "priority_score": 60.41,
+      "tier": "HIGH",
+      "observed_inflow": 44470.93,
+      "observed_outflow": 0.0,
+      "observed_net_balance": 44470.93,
+      "estimated_recoverable_amount": 26669.13,
+      "recoverability_score": 0.4041,
+      "movement_risk": 0.5782,
+      "evidence_strength": 0.9603,
+      "fraud_tx_hits": 4,
+      "ml_max_risk": 0.9884,
+      "rationale": "Observed net trapped balance of $44,470.93 (inflow $44,470.93 minus outflow $0.00). Strong evidence (4 flagged txs, max ML risk 0.99).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_05_2",
+      "priority_score": 44.56,
+      "tier": "MEDIUM",
+      "observed_inflow": 39261.41,
+      "observed_outflow": 37690.95,
+      "observed_net_balance": 1570.46,
+      "estimated_recoverable_amount": 939.77,
+      "recoverability_score": 0.0142,
+      "movement_risk": 0.6768,
+      "evidence_strength": 0.812,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.9916,
+      "rationale": "Observed net trapped balance of $1,570.46 (inflow $39,261.41 minus outflow $37,690.95). High dissipation urgency (0.68) due to rapid outflow/cash-out proximity. Strong evidence (2 flagged txs, max ML risk 0.99).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_13_0",
+      "priority_score": 44.06,
+      "tier": "MEDIUM",
+      "observed_inflow": 32960.93,
+      "observed_outflow": 31642.49,
+      "observed_net_balance": 1318.44,
+      "estimated_recoverable_amount": 795.36,
+      "recoverability_score": 0.0121,
+      "movement_risk": 0.6697,
+      "evidence_strength": 0.8054,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.9796,
+      "rationale": "Observed net trapped balance of $1,318.44 (inflow $32,960.93 minus outflow $31,642.49). High dissipation urgency (0.67) due to rapid outflow/cash-out proximity. Strong evidence (2 flagged txs, max ML risk 0.98).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_13_2",
+      "priority_score": 43.23,
+      "tier": "MEDIUM",
+      "observed_inflow": 16450.45,
+      "observed_outflow": 15792.43,
+      "observed_net_balance": 658.02,
+      "estimated_recoverable_amount": 401.54,
+      "recoverability_score": 0.0061,
+      "movement_risk": 0.6597,
+      "evidence_strength": 0.796,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.9624,
+      "rationale": "High dissipation urgency (0.66) due to rapid outflow/cash-out proximity. Strong evidence (2 flagged txs, max ML risk 0.96).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_07_0",
+      "priority_score": 42.89,
+      "tier": "MEDIUM",
+      "observed_inflow": 9956.57,
+      "observed_outflow": 9558.31,
+      "observed_net_balance": 398.26,
+      "estimated_recoverable_amount": 244.19,
+      "recoverability_score": 0.0037,
+      "movement_risk": 0.6555,
+      "evidence_strength": 0.792,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.9552,
+      "rationale": "High dissipation urgency (0.66) due to rapid outflow/cash-out proximity. Strong evidence (2 flagged txs, max ML risk 0.96).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_07_2",
+      "priority_score": 42.88,
+      "tier": "MEDIUM",
+      "observed_inflow": 10010.5,
+      "observed_outflow": 9610.08,
+      "observed_net_balance": 400.42,
+      "estimated_recoverable_amount": 245.55,
+      "recoverability_score": 0.0037,
+      "movement_risk": 0.6553,
+      "evidence_strength": 0.7919,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.955,
+      "rationale": "High dissipation urgency (0.66) due to rapid outflow/cash-out proximity. Strong evidence (2 flagged txs, max ML risk 0.95).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_13_1",
+      "priority_score": 40.5,
+      "tier": "MEDIUM",
+      "observed_inflow": 8026.44,
+      "observed_outflow": 7705.38,
+      "observed_net_balance": 321.06,
+      "estimated_recoverable_amount": 196.95,
+      "recoverability_score": 0.003,
+      "movement_risk": 0.5884,
+      "evidence_strength": 0.7916,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.9545,
+      "rationale": "Strong evidence (2 flagged txs, max ML risk 0.95).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_13_3",
+      "priority_score": 40.07,
+      "tier": "MEDIUM",
+      "observed_inflow": 11306.83,
+      "observed_outflow": 10854.56,
+      "observed_net_balance": 452.27,
+      "estimated_recoverable_amount": 280.02,
+      "recoverability_score": 0.0042,
+      "movement_risk": 0.5801,
+      "evidence_strength": 0.7839,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.9404,
+      "rationale": "Strong evidence (2 flagged txs, max ML risk 0.94).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_07_3",
+      "priority_score": 39.81,
+      "tier": "MEDIUM",
+      "observed_inflow": 24134.5,
+      "observed_outflow": 23169.12,
+      "observed_net_balance": 965.38,
+      "estimated_recoverable_amount": 602.94,
+      "recoverability_score": 0.0091,
+      "movement_risk": 0.5723,
+      "evidence_strength": 0.7765,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.927,
+      "rationale": "Strong evidence (2 flagged txs, max ML risk 0.93).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_07_1",
+      "priority_score": 39.62,
+      "tier": "MEDIUM",
+      "observed_inflow": 21938.09,
+      "observed_outflow": 21060.57,
+      "observed_net_balance": 877.52,
+      "estimated_recoverable_amount": 549.74,
+      "recoverability_score": 0.0083,
+      "movement_risk": 0.5695,
+      "evidence_strength": 0.7739,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.9223,
+      "rationale": "Strong evidence (2 flagged txs, max ML risk 0.92).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_VICTIM_05",
+      "priority_score": 37.74,
+      "tier": "MEDIUM",
+      "observed_inflow": 0.0,
+      "observed_outflow": 46323.88,
+      "observed_net_balance": 0.0,
+      "estimated_recoverable_amount": 0.0,
+      "recoverability_score": 0.0,
+      "movement_risk": 0.6001,
+      "evidence_strength": 0.6693,
+      "fraud_tx_hits": 1,
+      "ml_max_risk": 0.9745,
+      "rationale": "High dissipation urgency (0.60) due to rapid outflow/cash-out proximity. Strong evidence (1 flagged txs, max ML risk 0.97).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_VICTIM_13",
+      "priority_score": 37.17,
+      "tier": "MEDIUM",
+      "observed_inflow": 0.0,
+      "observed_outflow": 68744.64,
+      "observed_net_balance": 0.0,
+      "estimated_recoverable_amount": 0.0,
+      "recoverability_score": 0.0,
+      "movement_risk": 0.5904,
+      "evidence_strength": 0.6602,
+      "fraud_tx_hits": 1,
+      "ml_max_risk": 0.9579,
+      "rationale": "Strong evidence (1 flagged txs, max ML risk 0.96).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_VICTIM_07",
+      "priority_score": 37.12,
+      "tier": "MEDIUM",
+      "observed_inflow": 0.0,
+      "observed_outflow": 66039.66,
+      "observed_net_balance": 0.0,
+      "estimated_recoverable_amount": 0.0,
+      "recoverability_score": 0.0,
+      "movement_risk": 0.5895,
+      "evidence_strength": 0.6594,
+      "fraud_tx_hits": 1,
+      "ml_max_risk": 0.9564,
+      "rationale": "Strong evidence (1 flagged txs, max ML risk 0.96).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_HUB_05",
+      "priority_score": 31.61,
+      "tier": "MEDIUM",
+      "observed_inflow": 46323.88,
+      "observed_outflow": 46323.89,
+      "observed_net_balance": 0.0,
+      "estimated_recoverable_amount": 0.0,
+      "recoverability_score": 0.0,
+      "movement_risk": 0.204,
+      "evidence_strength": 0.9787,
+      "fraud_tx_hits": 5,
+      "ml_max_risk": 0.9916,
+      "rationale": "Strong evidence (5 flagged txs, max ML risk 0.99).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_HUB_07",
+      "priority_score": 31.02,
+      "tier": "MEDIUM",
+      "observed_inflow": 66039.66,
+      "observed_outflow": 66039.66,
+      "observed_net_balance": 0.0,
+      "estimated_recoverable_amount": 0.0,
+      "recoverability_score": 0.0,
+      "movement_risk": 0.2009,
+      "evidence_strength": 0.9594,
+      "fraud_tx_hits": 5,
+      "ml_max_risk": 0.9564,
+      "rationale": "Strong evidence (5 flagged txs, max ML risk 0.96).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_HUB_13",
+      "priority_score": 30.92,
+      "tier": "MEDIUM",
+      "observed_inflow": 68744.64,
+      "observed_outflow": 68744.65,
+      "observed_net_balance": 0.0,
+      "estimated_recoverable_amount": 0.0,
+      "recoverability_score": 0.0,
+      "movement_risk": 0.1954,
+      "evidence_strength": 0.9631,
+      "fraud_tx_hits": 5,
+      "ml_max_risk": 0.9633,
+      "rationale": "Strong evidence (5 flagged txs, max ML risk 0.96).",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_05_1",
+      "priority_score": 22.74,
+      "tier": "MEDIUM",
+      "observed_inflow": 3835.53,
+      "observed_outflow": 3682.11,
+      "observed_net_balance": 153.42,
+      "estimated_recoverable_amount": 126.29,
+      "recoverability_score": 0.0019,
+      "movement_risk": 0.2855,
+      "evidence_strength": 0.5069,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.4367,
+      "rationale": "Elevated ML risk (0.44) with $3,835.53 observed inflow.",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_05_0",
+      "priority_score": 21.98,
+      "tier": "MEDIUM",
+      "observed_inflow": 1130.04,
+      "observed_outflow": 1084.84,
+      "observed_net_balance": 45.2,
+      "estimated_recoverable_amount": 38.83,
+      "recoverability_score": 0.0006,
+      "movement_risk": 0.3002,
+      "evidence_strength": 0.458,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.3479,
+      "rationale": "Elevated ML risk (0.35) with $1,130.04 observed inflow.",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    },
+    {
+      "account": "C_MULE_05_3",
+      "priority_score": 19.73,
+      "tier": "MEDIUM",
+      "observed_inflow": 2096.91,
+      "observed_outflow": 2013.03,
+      "observed_net_balance": 83.88,
+      "estimated_recoverable_amount": 72.0,
+      "recoverability_score": 0.0011,
+      "movement_risk": 0.2346,
+      "evidence_strength": 0.459,
+      "fraud_tx_hits": 2,
+      "ml_max_risk": 0.3497,
+      "rationale": "Elevated ML risk (0.35) with $2,096.91 observed inflow.",
+      "amount_labels": {
+        "observed_inflow": "OBSERVED",
+        "observed_outflow": "OBSERVED",
+        "observed_net_balance": "OBSERVED",
+        "estimated_recoverable_amount": "ESTIMATED"
+      }
+    }
+  ],
+  "advisory_notice": "RecoverAI provides advisory prioritisation only; human analyst approval is required before any freeze or hold action."
+}
